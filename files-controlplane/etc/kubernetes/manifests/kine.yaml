@@ -45,7 +45,7 @@ spec:
             - -c
             - pg_isready --username=$POSTGRES_USER --dbname=$POSTGRES_DB --timeout=1
     - name: kine-kine
-      image: ghcr.io/k3s-io/kine:v0.17.6@sha256:826a0431b3baea85d2f2a937a89fdb203137694da7c8a2343a5bcab8721212e6
+      image: ghcr.io/k3s-io/kine:v0.17.7@sha256:aaa35742119382991117a5d933682feaccfc2db5ae5ea364045e2e3691c752e4
       imagePullPolicy: IfNotPresent
       securityContext:
         # kine runs as nobody by default, but on this configuration it needs to read certs from /etc/kubernetes/pki,
